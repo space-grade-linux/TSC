@@ -41,13 +41,37 @@ The goal of the group is to advance space technology innovation and competitiven
 
 ## Attended this meeting
 
--
+- Ivan Perez (KBR @ NASA Ames Research Center)
+- Philip Balister (OpenEmbedded)
+- Martin Halle (Hamburg University of Technology)
+- Yasushi SHOJI (Space Cubics)
+- Cyril Jean (Microchip)
+- Ramón Roche (Dronecode Foundation)
+- Nick Zajerko-McKee (Vorago Technologies)
+- Michael Monaghan (NASA GSFC)
+- Piotr Skrzypek (European Space Agency)
+- Nicolae Butnari (SES)
+- Matthias Schmitz (Port 4949)
+- Yassine Cherni (GoMyRobot)
+- Chi-kwan Chan (University of Arizona)
+- Charles Perry (Microchip)
+- Shefali Sharma
+- Joshua Krage (NASA)
+- Sandipan Ghosh (Tweaklogic)
+- Gary Crum (Voyager)
+- Pedro Roque (JPL)
+- Frank Loweree (Tuxera)
+- Brennan Hay (NASA GSFC)
+- Pawel Wodnicki (32bitmicro LLC)
+- Rob Woolley (Wind River)
 
 ## Attended recently in the past
 
 - Alexey Simonov (TII)
 - Brennan Hay (NASA GSFC)
 - Brian Kempa
+- Charles Perry (Microchip)
+- Chi-kwan Chan (University of Arizona)
 - Christopher Heistand
 - Cuauhtemoc Castellanos (SES)
 - Cyril Jean (Microchip)
@@ -56,6 +80,7 @@ The goal of the group is to advance space technology innovation and competitiven
 - Douglas Landgraf (Red Hat)
 - Duc Pham (Tweaklogic)
 - Eoin Dickson (Microchip)
+- Frank Loweree (Tuxera)
 - Gabriele Paoloni (Red Hat)
 - Gary Crum (Voyager Technologies)
 - Geoffrey Biggs (Open Source Robotics Foundation)
@@ -70,13 +95,14 @@ The goal of the group is to advance space technology innovation and competitiven
 - Jan-Simon Moeller (AGL)
 - Joe Speed (Ampere)
 - Johan Bertrand (SES)
+- Joshua Krage (NASA)
 - Juan Solano
 - Kate Stewart (LF)
 - Leonidas Kosmidis (Barcelona Supercomputing Center)
 - Lukas Mazl (Technical University of Liberec)
 - Maciej Nowak (KP Labs)
 - Manuel Beltran (Boeing)
-- Martin Halle (TUHH)
+- Martin Halle (Hamburg University of Technology)
 - Matt Weber (The Boeing Company)
 - Matthias Schmitz
 - Michael Krasnyk (The Exploration Company)
